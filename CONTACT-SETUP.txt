@@ -1,0 +1,6 @@
+Contact form setup
+1. Publish the site over HTTPS.
+2. Submit a test enquiry from Contact Us.
+3. Open info@waslbh.site and confirm the FormSubmit activation email (check spam).
+4. Submit a second test and verify actual delivery. FormSubmit provides the submission confirmation page and spam protection.
+No mailbox credentials are stored in the website. Delivery has not been tested.
