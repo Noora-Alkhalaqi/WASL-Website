@@ -1,0 +1,3 @@
+Open index.html. All six pages use style.css and site.js.
+Image placeholders: add PNG files to assets/ with exact names: homepage.png (Fig 53), consular.png (60), student.png (61), tracking.png (66), staff.png (72), admin.png (82), msafer.png (96). Crop screenshots and remove any personal data or official branding that could imply endorsement.
+Add noora.jpg and shafaa.jpg and noora-cv.pdf and shafaa-cv.pdf. Replace CV placeholders with links if opening locally; automatic file check works on HTTP hosting. Remove personal identifiers from public CVs. Add real LinkedIn links on About and Contact. Replace video placeholder with video or embed. Add domain email and configure form endpoint before enabling submit. Mission, vision and tagline are proposed marketing wording.
